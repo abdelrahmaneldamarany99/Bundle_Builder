@@ -1,0 +1,505 @@
+/* ── App shell ── */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+}
+
+/* ── Top nav ── */
+.app-nav {
+  background-color: var(--color-bg-card);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.nav-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.nav-logo {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.nav-logo-text {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  letter-spacing: -0.03em;
+}
+.nav-logo-sub {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-light);
+}
+.nav-tabs {
+  display: flex;
+  gap: 4px;
+}
+.nav-tab {
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid transparent;
+  background: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-medium);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: var(--font-family);
+}
+.nav-tab:hover {
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+}
+.nav-tab.active {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+/* ── Main wrapper ── */
+.app-main {
+  flex: 1;
+}
+
+/* ════════════════════════════════════════
+   BUILDER PAGE  (two-column)
+════════════════════════════════════════ */
+.builder-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  display: grid;
+  grid-template-columns: 1fr 360px;
+  gap: 32px;
+  align-items: start;
+}
+
+/* Left column */
+.bp-left-col {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  box-shadow: var(--box-shadow-sm);
+}
+.bp-hero-header {
+  border: 2px dashed #93c5fd;
+  border-radius: 8px;
+  padding: 20px 24px;
+  text-align: center;
+  margin-bottom: 0;
+}
+.bp-hero-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--color-text-dark);
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+.bp-accordion-list {
+  background-color: var(--color-bg-card);
+  border-radius: 0 0 var(--border-radius-lg) var(--border-radius-lg);
+}
+
+/* Right column */
+.bp-right-col {
+  position: sticky;
+  top: 72px;
+  display: flex;
+  flex-direction: column;
+  background-color: #EDF4FF;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  box-shadow: var(--box-shadow-sm);
+}
+
+/* ════════════════════════════════════════
+   REVIEW PANEL  (right col top)
+════════════════════════════════════════ */
+.review-panel {
+  padding: 24px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.rp-label {
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--color-text-light);
+  margin: 0;
+}
+.rp-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-text-dark);
+  letter-spacing: -0.02em;
+  margin: 4px 0 0;
+}
+.rp-subtitle {
+  font-size: 0.82rem;
+  color: var(--color-text-medium);
+  line-height: 1.45;
+  margin: 4px 0 0;
+}
+.rp-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.rp-category-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-border);
+}
+.rp-category-group:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.rp-category-title {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-light);
+}
+.rp-line-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.rp-line-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.rp-item-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  min-width: 0;
+}
+.rp-thumb-wrapper {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  background-color: white;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+.rp-thumb {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+.rp-item-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.rp-item-name {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.rp-item-variant {
+  font-size: 0.72rem;
+  color: var(--color-text-light);
+  margin-top: 2px;
+}
+.rp-item-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.rp-price-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 58px;
+}
+.rp-compare-price {
+  font-size: 0.7rem;
+  text-decoration: line-through;
+  color: var(--color-text-light);
+}
+.rp-price {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+.rp-price.free {
+  color: var(--color-success);
+}
+.rp-price.purple {
+  color: var(--color-primary);
+}
+.rp-empty {
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  text-align: center;
+  padding: 16px 0;
+}
+
+/* compact stepper inside review panel */
+.stepper-compact .stepper-btn {
+  width: 24px;
+  height: 24px;
+  font-size: 0.9rem;
+}
+.stepper-compact .stepper-count {
+  width: 22px;
+  font-size: 0.82rem;
+}
+
+/* ════════════════════════════════════════
+   CHECKOUT SIDEBAR  (right col bottom)
+════════════════════════════════════════ */
+.checkout-sidebar {
+  border-top: 1px solid var(--color-border);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: var(--color-bg-review);
+}
+.cs-shipping-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-border);
+}
+.cs-shipping-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cs-shipping-icon {
+  width: 40px;
+  height: 40px;
+  background-color: white;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cs-shipping-icon img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+.cs-shipping-label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+.cs-shipping-price {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.cs-price-strike {
+  font-size: 0.72rem;
+  text-decoration: line-through;
+  color: var(--color-text-light);
+}
+.cs-price-free {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+.cs-totals-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.cs-badge-totals-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.cs-satisfaction-badge {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+}
+.cs-right-totals {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+.cs-financing-pill {
+  background-color: var(--color-primary);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.cs-price-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+.cs-base-total {
+  font-size: 1.1rem;
+  text-decoration: line-through;
+  color: var(--color-text-light);
+}
+.cs-active-total {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--color-text-dark);
+}
+.cs-savings-callout {
+  color: var(--color-success);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 8px 12px;
+  border-radius: var(--border-radius-sm);
+  text-align: center;
+}
+.cs-checkout-btn {
+  width: 100%;
+  background-color: var(--color-primary);
+  color: white;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 14px;
+  border-radius: var(--border-radius-sm);
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-family: var(--font-family);
+}
+.cs-checkout-btn:hover {
+  background-color: var(--color-primary-hover);
+}
+.cs-save-btn {
+  background: none;
+  border: none;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--color-text-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-align: center;
+  cursor: pointer;
+  font-family: var(--font-family);
+  transition: color 0.2s ease;
+}
+.cs-save-btn:hover {
+  color: var(--color-primary);
+}
+
+/* ════════════════════════════════════════
+   SUMMARY PAGE  (single column – page 1)
+════════════════════════════════════════ */
+.osp-page {
+  background-color: white;
+  padding: 0 75px 50px 75px;
+}
+.summary-page {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.sp-builder-section {
+  background-color: var(--color-bg-card);
+  overflow: hidden;
+}
+.sp-hero-header {
+  padding: 20px 24px;
+  text-align: center;
+}
+.sp-hero-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-text-dark);
+  letter-spacing: -0.03em;
+  margin: 0;
+}
+.sp-accordion-list {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Next button – used on both pages */
+.btn-next {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 10px 22px;
+  border-radius: var(--border-radius-sm);
+  border: 1.5px solid var(--color-primary);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: var(--font-family);
+}
+.btn-next:hover {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+/* ════════════════════════════════════════
+   RESPONSIVE
+════════════════════════════════════════ */
+@media (max-width: 900px) {
+  .builder-page {
+    grid-template-columns: 1fr;
+    padding: 20px 16px;
+  }
+  .bp-right-col {
+    position: static;
+    order: -1;
+  }
+}
+@media (max-width: 600px) {
+  .bp-hero-title,
+  .sp-hero-title {
+    font-size: 1.6rem;
+  }
+  .cs-badge-totals-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .cs-right-totals {
+    align-items: center;
+  }
+  .summary-page {
+    padding: 24px 16px;
+    gap: 24px;
+  }
+}

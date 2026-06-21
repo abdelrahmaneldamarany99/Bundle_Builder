@@ -1,0 +1,209 @@
+{
+  "steps": [
+    {
+      "id": "cameras",
+      "number": 1,
+      "title": "Choose your cameras",
+      "iconName": "camera",
+      "products": [
+        {
+          "id": "wyze-cam-v4",
+          "title": "Wyze Cam v4",
+          "description": "The clearest Wyze Cam ever made.",
+          "learnMoreUrl": "#",
+          "badge": "Save 22%",
+          "basePrice": 35.98,
+          "price": 27.98,
+          "category": "CAMERAS",
+          "variants": [
+            {
+              "id": "white",
+              "name": "White",
+              "colorCode": "#ffffff",
+              "image": "Wyze Cam v4.png",
+              "swatchImage": "Wyze Cam v4.png"
+            },
+            {
+              "id": "grey",
+              "name": "Grey",
+              "colorCode": "#888888",
+              "image": "Wyze_Cam_V4_01.0001.png (1).png",
+              "swatchImage": "Wyze Cam v4.png"
+            },
+            {
+              "id": "black",
+              "name": "Black",
+              "colorCode": "#222222",
+              "image": "image 16 (1).png",
+              "swatchImage": "Wyze Cam v4 (2).png"
+            }
+          ]
+        },
+        {
+          "id": "wyze-cam-pan-v3",
+          "title": "Wyze Cam Pan v3",
+          "description": "360° pan and 180° tilt security camera.",
+          "learnMoreUrl": "#",
+          "badge": "Save 12%",
+          "basePrice": 57.98,
+          "price": 47.98,
+          "category": "CAMERAS",
+          "variants": [
+            {
+              "id": "white",
+              "name": "White",
+              "colorCode": "#ffffff",
+              "image": "image 13 (3).png",
+              "swatchImage": "Wyze Cam v4.png"
+            },
+            {
+              "id": "black",
+              "name": "Black",
+              "colorCode": "#222222",
+              "image": "image 13 (3).png",
+              "swatchImage": "Wyze Cam v4 (2).png"
+            }
+          ]
+        },
+        {
+          "id": "wyze-cam-floodlight-v2",
+          "title": "Wyze Cam Floodlight v2",
+          "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+          "learnMoreUrl": "#",
+          "badge": "Save 22%",
+          "basePrice": 89.98,
+          "price": 69.98,
+          "category": "CAMERAS",
+          "variants": [
+            {
+              "id": "white",
+              "name": "White",
+              "colorCode": "#ffffff",
+              "image": "image 110 (1).png",
+              "swatchImage": "Wyze Cam v4.png"
+            },
+            {
+              "id": "black",
+              "name": "Black",
+              "colorCode": "#222222",
+              "image": "image 110 (1).png",
+              "swatchImage": "Wyze Cam v4 (2).png"
+            }
+          ]
+        },
+        {
+          "id": "wyze-duo-cam-doorbell",
+          "title": "Wyze Duo Cam Doorbell",
+          "description": "Two cameras. Two views. Double the porch protection.",
+          "learnMoreUrl": "#",
+          "basePrice": 69.98,
+          "price": 69.98,
+          "category": "CAMERAS",
+          "image": "image 112.png"
+        },
+        {
+          "id": "wyze-battery-cam-pro",
+          "title": "Wyze Battery Cam Pro",
+          "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+          "learnMoreUrl": "#",
+          "basePrice": 89.98,
+          "price": 89.98,
+          "category": "CAMERAS",
+          "variants": [
+            {
+              "id": "white",
+              "name": "White",
+              "colorCode": "#ffffff",
+              "image": "image 113.png",
+              "swatchImage": "Wyze Cam v4.png"
+            },
+            {
+              "id": "black",
+              "name": "Black",
+              "colorCode": "#222222",
+              "image": "image 113.png",
+              "swatchImage": "Wyze Cam v4 (2).png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "number": 2,
+      "title": "Choose your sensors",
+      "iconName": "plan",
+      "products": [
+        {
+          "id": "cam-unlimited",
+          "title": "Cam Unlimited",
+          "description": "Unlock smart alerts, unlimited cloud recording, and more for all your cameras.",
+          "learnMoreUrl": "#",
+          "badge": "Save 23%",
+          "basePrice": 12.99,
+          "price": 9.99,
+          "isPlan": true,
+          "category": "HOME MONITORING PLAN",
+          "image": "Layer_1 (2).png"
+        }
+      ]
+    },
+    {
+      "id": "sensors",
+      "number": 3,
+      "title": "Choose your plan",
+      "iconName": "sensors",
+      "products": [
+        {
+          "id": "wyze-sense-motion-sensor",
+          "title": "Wyze Sense Motion Sensor",
+          "description": "Detects motion up to 30 feet away with 120° field of view.",
+          "learnMoreUrl": "#",
+          "basePrice": 29.99,
+          "price": 29.99,
+          "category": "SENSORS",
+          "image": "Wyze Sense Motion Sensor.png"
+        },
+        {
+          "id": "wyze-sense-hub",
+          "title": "Wyze Sense Hub (Required)",
+          "description": "The heart of your security system, connects all sensors to your Wi-Fi.",
+          "learnMoreUrl": "#",
+          "basePrice": 29.92,
+          "price": 0,
+          "category": "SENSORS",
+          "image": "Wyze Sense Hub.png",
+          "isRequired": true
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "number": 4,
+      "title": "Add extra protection",
+      "iconName": "protection",
+      "products": [
+        {
+          "id": "wyze-microsd-card",
+          "title": "Wyze MicroSD Card (256GB)",
+          "description": "High-endurance microSD card for continuous local recording.",
+          "learnMoreUrl": "#",
+          "basePrice": 20.98,
+          "price": 20.98,
+          "category": "ACCESSORIES",
+          "image": "Black 256GB microSD card with the Wyze logo on it. Includes Class 10 and UHS-3 (U3) labelling.png"
+        },
+        {
+          "id": "wyze-sense-keypad",
+          "title": "Wyze Sense Keypad",
+          "description": "Arm or disarm your system quickly with a passcode.",
+          "learnMoreUrl": "#",
+          "basePrice": 19.99,
+          "price": 19.99,
+          "category": "ACCESSORIES",
+          "image": "Wyze Sense Keypad.png"
+        }
+      ]
+    }
+  ]
+}
