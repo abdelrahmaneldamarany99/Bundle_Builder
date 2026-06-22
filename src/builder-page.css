@@ -69,9 +69,9 @@
   flex: 1;
 }
 
-/* ════════════════════════════════════════
+/* 
    BUILDER PAGE  (two-column)
-════════════════════════════════════════ */
+ */
 .builder-page {
   max-width: 1280px;
   margin: 0 auto;
@@ -123,9 +123,9 @@
   box-shadow: var(--box-shadow-sm);
 }
 
-/* ════════════════════════════════════════
+/* 
    REVIEW PANEL  (right col top)
-════════════════════════════════════════ */
+ */
 .review-panel {
   padding: 24px 20px 16px;
   display: flex;
@@ -275,9 +275,9 @@
   font-size: 0.82rem;
 }
 
-/* ════════════════════════════════════════
+/* 
    CHECKOUT SIDEBAR  (right col bottom)
-════════════════════════════════════════ */
+ */
 .checkout-sidebar {
   border-top: 1px solid var(--color-border);
   padding: 20px;
@@ -419,9 +419,9 @@
   color: var(--color-primary);
 }
 
-/* ════════════════════════════════════════
+/* 
    SUMMARY PAGE  (single column – page 1)
-════════════════════════════════════════ */
+ */
 .osp-page {
   background-color: white;
   padding: 0 75px 50px 75px;
@@ -473,9 +473,9 @@
   color: white;
 }
 
-/* ════════════════════════════════════════
+/* 
    RESPONSIVE
-════════════════════════════════════════ */
+ */
 @media (max-width: 900px) {
   .builder-page {
     grid-template-columns: 1fr;
