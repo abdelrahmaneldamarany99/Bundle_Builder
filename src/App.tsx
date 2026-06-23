@@ -7,7 +7,7 @@ import { OrderSummaryPage } from "./pages/OrderSummaryPage";
 type PageId = "summary" | "builder" | "order-summary";
 
 const AppContent: React.FC = () => {
-  const [currentPage, setCurrentPage] = useState<PageId>("builder");
+  const [currentPage, setCurrentPage] = useState<PageId>("summary");
 
   return (
     <div className="app-root">

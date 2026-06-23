@@ -815,6 +815,13 @@ a:hover {
   height: 12px;
   fill: currentColor;
 }
+.arrow-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+  max-width: 120px;
+}
 
 /* Responsiveness */
 @media (max-width: 600px) {

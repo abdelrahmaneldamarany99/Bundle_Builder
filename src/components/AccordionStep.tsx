@@ -2,13 +2,15 @@ import React from "react";
 import { useBundle } from "../context/BundleContext";
 import type { Step } from "../context/BundleContext";
 import { ProductCard } from "./ProductCard";
+import Arrow from "./Arrow";
 
 interface AccordionStepProps {
   step: Step;
 }
 
 export const AccordionStep: React.FC<AccordionStepProps> = ({ step }) => {
-  const { openStep, toggleStep, setOpenStep, getStepSelectedCount, steps } = useBundle();
+  const { openStep, toggleStep, setOpenStep, getStepSelectedCount, steps } =
+    useBundle();
 
   const isOpen = openStep === step.number;
   const selectedCount = getStepSelectedCount(step.id);
@@ -19,7 +21,7 @@ export const AccordionStep: React.FC<AccordionStepProps> = ({ step }) => {
       case "camera":
         return "camera.png";
       case "plan":
-        return "Layer_1 (2).png";
+        return "logo_hms_new 1 (1).png";
       case "sensors":
         return "Group 1417 (1).png";
       case "protection":
@@ -29,7 +31,8 @@ export const AccordionStep: React.FC<AccordionStepProps> = ({ step }) => {
     }
   };
 
-  const nextStep = step.number < 4 ? steps.find((s) => s.number === step.number + 1) : null;
+  const nextStep =
+    step.number < 4 ? steps.find((s) => s.number === step.number + 1) : null;
 
   return (
     <div className="step-container">
@@ -43,16 +46,22 @@ export const AccordionStep: React.FC<AccordionStepProps> = ({ step }) => {
         <div className="step-main-row">
           <div className="step-title-block">
             <div className="step-icon-wrapper">
-              <img src={`/assets/${getIconPath(step.iconName)}`} alt="" aria-hidden="true" />
+              <img
+                src={`/assets/${getIconPath(step.iconName)}`}
+                alt=""
+                aria-hidden="true"
+              />
             </div>
             <h2 className="step-title">{step.title}</h2>
           </div>
-          <div className={`step-status ${hasSelection ? "has-selection" : "no-selection"}`}>
+          <div
+            className={`step-status ${
+              hasSelection ? "has-selection" : "no-selection"
+            }`}
+          >
             {hasSelection && <span>{selectedCount} selected</span>}
             <span className={`step-chevron ${isOpen ? "open" : "closed"}`}>
-              <svg className="chevron-icon" viewBox="0 0 24 24">
-                <path d="M7.41 15.41L12 10.83l4.59 4.58L18 14l-6-6-6 6z" />
-              </svg>
+              {isOpen ? <Arrow open={isOpen} /> : <Arrow open={!isOpen} />}
             </span>
           </div>
         </div>

@@ -131,7 +131,7 @@
     {
       "id": "plan",
       "number": 2,
-      "title": "Choose your sensors",
+      "title": "Choose your plan",
       "iconName": "plan",
       "products": [
         {
@@ -151,7 +151,7 @@
     {
       "id": "sensors",
       "number": 3,
-      "title": "Choose your plan",
+      "title": "Choose your sensors",
       "iconName": "sensors",
       "products": [
         {
