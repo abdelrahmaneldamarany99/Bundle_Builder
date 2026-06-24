@@ -95,7 +95,7 @@ export const ReviewItemsPanel: React.FC = () => {
   };
 
   return (
-    <div className="review-items-card" style={{backgroundColor:"#EDF4FF", borderRadius:"12px"}}>
+    <div className="review-items-card" style={{backgroundColor:"#EDF4FF"}}>
       <div className="review-header-section">
         <span className="review-meta">REVIEW</span>
         <h2 className="review-title">Your security system</h2>

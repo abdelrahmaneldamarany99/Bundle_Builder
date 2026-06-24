@@ -106,10 +106,6 @@ a:hover {
   margin-bottom: -10px;
 }
 
-.step-header:hover {
-  background-color: #fafbfc;
-}
-
 .step-meta {
   font-size: 0.65rem;
   font-weight: 700;
@@ -837,10 +833,6 @@ a:hover {
   .checkout-summary-card,
   .review-items-card {
     padding: 24px 16px;
-  }
-
-  .step-header {
-    padding: 16px 20px;
   }
 
   .step-content-inner {
