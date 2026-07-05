@@ -68,9 +68,7 @@ export const OrderSummaryPage: React.FC = () => {
           </div>
         </div>
 
-        <div
-          style={{ display: "flex", gap: "24px", backgroundColor: "#EDF4FF" }}
-        >
+        <div className="osp-content-row">
           <ReviewItemsPanel />
 
           <div
